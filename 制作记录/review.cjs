@@ -2,6 +2,7 @@ const path=require('node:path'),fs=require('node:fs'),{pathToFileURL}=require('u
 const {chromium}=require(process.env.PLAYWRIGHT_ROOT||'playwright-core');
 const root=path.dirname(__dirname),web=path.join(root,'Web'),qa=path.join(__dirname,'检查');
 async function open(opts={}){
+ fs.mkdirSync(qa,{recursive:true});
  const browser=await chromium.launch({channel:'msedge',headless:true,args:['--disable-background-timer-throttling','--enable-gpu','--use-angle=d3d11','--enable-unsafe-swiftshader']});
  const page=await browser.newPage({viewport:{width:3840,height:2160}});
  page.on('pageerror',e=>console.error(e));page.on('console',m=>{if(m.type()==='error')console.error(m.text())});

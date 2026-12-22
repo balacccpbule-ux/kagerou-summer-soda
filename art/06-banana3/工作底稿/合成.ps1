@@ -2,11 +2,11 @@ $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Drawing
 $work=$PSScriptRoot
 $dir=Split-Path -Path $work -Parent
-$src=Join-Path $dir '手改原稿.png'
+$src=Join-Path $dir 'banana3.png'
 $base=[Drawing.Bitmap]::new($src)
 $art=[Drawing.Bitmap]::new((Join-Path $work '定位.png'))
 $matte=[Drawing.Bitmap]::new(640,512)
-$dest=Join-Path $dir '汽水放晴-手改精修.png'
+$dest=Join-Path $dir '汽水放晴-局部精修.png'
 # Apertures in the crop. Only these windows accept painted pixels from the new illustration.
 function Register-PaintPatch([int[]]$coords, [double]$pad, [string]$area, [double]$strength) {
   [int[]]$xs=for($i=0;$i -lt $coords.Length;$i+=2){$coords[$i]}
@@ -65,5 +65,5 @@ try {
   $matte.Save((Join-Path $work '局部蒙版.png'),[Drawing.Imaging.ImageFormat]::Png)
 }finally{$base.Dispose();$art.Dispose();$matte.Dispose()}
 ffmpeg.exe -y -v error -nostdin -i $dest -vf 'crop=416:432:942:436,scale=624:648:flags=lanczos' -frames:v 1 "$work\核对.png"
-ffmpeg.exe -y -v error -nostdin -i $src -i $dest -filter_complex "[0:v]crop=416:432:942:436,scale=624:648:flags=lanczos[a];[1:v]crop=416:432:942:436,scale=624:648:flags=lanczos[b];[a][b]hstack=inputs=2" -frames:v 1 "$dir\局部对比-左手改右精修.png"
+ffmpeg.exe -y -v error -nostdin -i $src -i $dest -filter_complex "[0:v]crop=416:432:942:436,scale=624:648:flags=lanczos[a];[1:v]crop=416:432:942:436,scale=624:648:flags=lanczos[b];[a][b]hstack=inputs=2" -frames:v 1 "$dir\comparison.png"
 

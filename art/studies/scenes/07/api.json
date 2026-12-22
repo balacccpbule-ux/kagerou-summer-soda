@@ -1,0 +1,85 @@
+{
+  "3": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "4",
+        0
+      ],
+      "seed": 691985827,
+      "steps": 25,
+      "cfg": 4.8,
+      "sampler_name": "dpmpp_2m_sde",
+      "scheduler": "karras",
+      "positive": [
+        "6",
+        0
+      ],
+      "negative": [
+        "7",
+        0
+      ],
+      "latent_image": [
+        "5",
+        0
+      ],
+      "denoise": 1
+    }
+  },
+  "4": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "animagine-xl-4.0-opt.safetensors"
+    }
+  },
+  "5": {
+    "class_type": "EmptyLatentImage",
+    "inputs": {
+      "width": 1280,
+      "height": 720,
+      "batch_size": 1
+    }
+  },
+  "6": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "4",
+        1
+      ],
+      "text": "1girl, imaizumi kagerou, touhou, solo, safe, mature female, red eyes, very long dark brown hair, bangs, brown wolf ears, (short black capelet:1.13), oval red brooch, white dress, long sleeves, wide black cuffs, long red and white skirt, (summer:1.16), (lush vivid yellow-green foliage:1.22), (asymmetrical composition:1.12), wide landscape, subject on the right, quiet negative space on the left, on right side, (butterfly on nose:1.22), looking at butterfly, cross-eyed surprise, shoulders portrait, glass greenhouse, giant tropical green leaves, ferns, pale blue butterfly, sunlight filtered through foliage, shadows and light dots on cheek, luminous pale green, (scenery:1.12), depth, (finely detailed illustration:1.2), (delicate hair:1.12), (soft shading:1.16), glistening eyes, (detailed background:1.16), cinematic lighting, delicate rim light, masterpiece, best quality, high score, great score, absurdres"
+    }
+  },
+  "7": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "4",
+        1
+      ],
+      "text": "nsfw, explicit, nude, suggestive, cleavage, skimpy, midriff, bare shoulders, off shoulder, short skirt, underwear, thighs, large breasts, child, loli, chibi, photorealistic, 3d, animal face, dog, extra ears, extra tails, multiple girls, multiple views, character sheet, bad anatomy, bad hands, malformed fingers, extra digits, missing fingers, extra limbs, deformed, text, signature, watermark, logo, border, blurry, jpeg artifacts, worst quality, low quality, bad score, flat color, flat shading, cel shading, vector art, thick outline, unfinished, 1990s, 2000s, low detail, oversaturated, messy hair, asymmetrical eyes, tiny head, neck bow, bowtie, big ribbon, scarf, detached sleeves, corset, belt, short cape with frills, animal tail, bystanders, crowd"
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "vae": [
+        "4",
+        2
+      ],
+      "samples": [
+        "3",
+        0
+      ]
+    }
+  },
+  "20": {
+    "class_type": "PreviewImage",
+    "inputs": {
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

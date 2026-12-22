@@ -1,12 +1,14 @@
 {
   "name": "kagerou-summer-soda",
-  "version": "10.0.0",
+  "version": "10.0.1",
   "private": true,
   "description": "今泉影狼 · 汽水放晴 | WebGL 2 live wallpaper for Wallpaper Engine",
   "scripts": {
     "build": "node 制作记录/bundle.cjs",
     "test": "npm run build && node tools/verify.cjs && node 制作记录/rodLength.cjs",
-    "test:browser": "npm test && node 制作记录/testUI.cjs && node 制作记录/testWE.cjs && node 制作记录/zones.cjs",
+    "test:browser": "npm test && node 制作记录/testUI.cjs && node 制作记录/testWE.cjs && node 制作记录/zones.cjs && node tools/compare-test.cjs",
+    "hair:review": "npm run build && node 制作记录/edges.cjs && node 制作记录/slices.cjs && node 制作记录/views.cjs",
+    "video:check": "node 制作记录/check.cjs",
     "art:plan": "node tools/sketch.mjs",
     "art:check": "node tools/verify.cjs --art",
     "render": "node 制作记录/render.cjs",

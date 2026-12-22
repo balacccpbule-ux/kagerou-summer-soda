@@ -7,12 +7,12 @@ $out = Join-Path $root ('out/replay-' + [guid]::NewGuid().ToString('N').Substrin
 if (-not $IsWindows) { throw 'These original composites use System.Drawing on Windows.' }
 Get-Command ffmpeg.exe -ErrorAction Stop | Out-Null
 New-Item -Path $out -ItemType Directory | Out-Null
-foreach ($folder in '03-repair','05-neckline','06-hand') {
+foreach ($folder in '03-repair','05-neckline','06-banana3') {
     Copy-Item -LiteralPath (Join-Path $art $folder) -Destination $out -Recurse
 }
 foreach ($entry in @(
     @('05-neckline','合回原图.ps1','汽水放晴-局部修正v3.png'),
-    @('06-hand','合成.ps1','汽水放晴-手改精修.png')
+    @('06-banana3','合成.ps1','汽水放晴-局部精修.png')
 )) {
     $work = Join-Path $out $entry[0]
     $dst = Join-Path $work $entry[2]

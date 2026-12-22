@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>汽水放晴 · 影狼选稿室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d211d;color:#fbfbea;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(94%,1120px,calc((100vh - 238px)*1.78));min-width:min(94%,780px);margin:auto;padding:22px 0}
+header,nav,footer,.switch{display:flex;flex-wrap:wrap;align-items:center;gap:10px}header,footer{justify-content:space-between}
+h1{font:600 30px/1.25 "Songti SC",SimSun,serif;letter-spacing:3px;margin:0}small{font-size:13px;color:#c3daac}
+nav{margin:16px 0 12px}select,button{cursor:pointer;font:inherit;background:#1b3932;color:inherit;padding:6px 13px;border:1px solid #426158;border-radius:8px}
+select{flex:1;max-width:100%;min-width:150px}button:hover{background:#2d4c3d}button[aria-pressed=true]{background:#d5ed8e;color:#153120;border-color:#d5ed8e}
+a{color:#d6ed96;text-underline-offset:5px}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #f5d993}
+figure{margin:0;position:relative;aspect-ratio:16/9;overflow:hidden;background:#091612;border-radius:12px;isolation:isolate;--cut:50%}
+img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}#a{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+input{position:absolute;inset:0;z-index:2;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;appearance:none}
+input::-webkit-slider-thumb{appearance:none;width:2px;height:100%;background:none}
+figure:focus-within{outline:3px solid #d5ed8e;outline-offset:3px}
+.line{position:absolute;left:var(--cut);top:0;height:100%;width:2px;background:white;box-shadow:0 0 6px #0005;pointer-events:none}
+.line:before{content:"◂　▸";line-height:35px;font-size:12px;text-align:center;color:#102a1d;width:35px;height:35px;border-radius:50%;background:#fff;position:absolute;top:50%;transform:translate(-50%,-50%);box-shadow:0 2px 10px #0004}
+figcaption{position:absolute;display:flex;justify-content:space-between;align-items:flex-start;inset:12px 12px auto;gap:6px}
+figcaption span{background:#0d211de8;padding:4px 10px;border-radius:6px;font-size:13px}
+p{color:#c8d9cf;margin:12px 0 8px}#links{display:flex;flex-wrap:wrap;gap:16px}
+@media(max-width:650px){main{padding-top:14px}header{gap:2px}h1{font-size:24px}header small{display:none}nav{gap:6px}nav button{flex:1;padding:6px 4px}select{flex-basis:100%}figcaption{inset:5px 5px auto}figcaption span{font-size:11px;padding:2px 5px}footer{font-size:13px}}
+</style>
+<main>
+<header><h1>汽水放晴 · 选稿室</h1><small>今泉影狼　/　青绿盛夏</small></header>
+<nav aria-label="比较方式"><button>局部修图</button><button>夏日十景</button><button>衣装十版</button><select aria-label="选择对比组"></select></nav>
+<figure>
+<img id="b" alt=""><img id="a" alt="">
+<figcaption><span id="left"></span><span id="right"></span></figcaption>
+<div class="line"></div>
+<input aria-label="左右拖动对照，方向键微调" type="range" min="0" max="100" step="0.25" value="50">
+</figure>
+<p id="note" aria-live="polite"></p>
+<footer><div id="links"></div><div class="switch"><button id="prev" aria-label="上一组">←</button><small id="pos"></small><button id="next" aria-label="下一组">→</button></div></footer>
+</main>
+<script>
+const el = s=>document.querySelector(s);
+const hero='02-illustration/selection.png',banana='06-banana3/banana3.png',polish='06-banana3/汽水放晴-局部精修.png';
+const scenes=["青柠树下","溪水刚刚好","绿荫荡到海边","汽水放晴","荷风过桥","驶向盛夏","玻璃温室里的访客","雨停时的单车","一片西瓜的时间","晚风有光"], styles=["弧边短肩","薄褶收拢","柔软翻领","贴肩圆弧","自然垂坠","短尾小扣","袖口内收","松袖细褶","原作轮廓","素面轻布"];
+const id=n=>String(n+1).padStart(2,'0');
+const sets=[
+ [
+ ['披肩与袖口','Image 2 近景',hero,'Banana3 修订稿',banana,'拖动分界线，观察披肩弧度、袖口边缘、鬓发和杯后白衣。两图之间包含多轮修订。',{'红圈批注':'03-repair/markup.png','修改要求':'03-repair/brief.txt'}],
+ ['局部精修','Banana3 修订稿',banana,'精修合成',polish,'对比颈侧肤色、红扣周围的布料和杯壁边缘。打开局部放大图可以看清蒙版范围内的变化。',{'局部放大':'06-banana3/comparison.png','精修提示词':'06-banana3/prompt.txt','蒙版':'06-banana3/工作底稿/局部蒙版.png'}],
+ ['庭院补景','局修 v2','03-repair/v2.png','补景空镜','04-garden/clean.png','检查石阶、风铃和桌沿能否对齐。发束摆动时，后面的庭院由空镜填补。',{'补景提示词':'04-garden/prompt.txt'}],
+ ['近景与远景','选中近景',hero,'扩图试样','studies/scenes/04/wide.png','远景补出了耳尖，也增加了左侧空白。最后沿用近景。',{'扩图提示词':'studies/scenes/04/reframe.txt'}],
+ ['最终画幅','局部精修',polish,'4K 成稿','../Web/summer.png','按同一画幅展示两个阶段。点击右图原件可以查看 3840 × 2160 的实际像素。',{}]
+ ],
+ scenes.map((name,k)=>{
+  const path='studies/scenes/'+id(k)+'/', local=k===3?'01-comfy/':path, image=k===3?'02-illustration/':path;
+  return [id(k)+'　'+name,'本地起稿',local+'sketch.png','场景选图',image+'selection.png','本地模型提供场景与配色，Image 2 重新安排构图。04 号近景进入了后续修图。',{'工作流':local+'workflow.json','API':local+'api.json','精绘提示词':image+'prompt.txt'}];
+ }),
+ styles.map((name,k)=>{
+  const path='studies/wardrobe/'+id(k)+'/';
+  return [id(k)+'　'+name,'原近景',hero,'试稿 '+id(k),path+'result.png','左侧固定为原近景。01 从原近景开始，其余九版都从 01 修改。这十版均未用于成品。',{'修订提示词':path+'prompt.txt',...(k===8?{'胸扣修订前':path+'before.png'}:{})}];
+ })
+];
+const menus=[...document.querySelectorAll('nav button')], select=el('select'),slider=el('input');
+let group=0;
+function move(){el('figure').style.setProperty('--cut',slider.value+'%')}
+function display(index){
+ const options=sets[group];index=(index+options.length)%options.length;select.selectedIndex=index;
+ const [,left,a,right,b,note,more]=options[index];
+ el('#a').src=a;el('#a').alt=el('#left').textContent=left;
+ el('#b').src=b;el('#b').alt=el('#right').textContent=right;
+ el('#note').textContent=note;el('#pos').textContent=(index+1)+' / '+options.length;
+ el('#links').replaceChildren(...Object.entries({'左图原件':a,'右图原件':b,...more}).map(([name,path])=>{
+  const link=document.createElement('a');link.textContent=name;link.href=path;link.target='_blank';link.rel='noopener';return link;
+ }));
+ slider.value=50;move();
+}
+function tab(n){group=n;menus.forEach((button,j)=>button.setAttribute('aria-pressed',String(n===j)));select.replaceChildren(...sets[n].map(([label])=>new Option(label)));display(0)}
+menus.forEach((button,j)=>button.onclick=()=>tab(j));
+select.onchange=()=>display(select.selectedIndex);
+slider.oninput=move;el('#prev').onclick=()=>display(select.selectedIndex-1);el('#next').onclick=()=>display(select.selectedIndex+1);tab(0);
+</script>
+</html>

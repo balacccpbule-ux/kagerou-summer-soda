@@ -6,11 +6,15 @@ import { setTimeout as sleep } from 'node:timers/promises';
 import assert from 'node:assert/strict';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const graph = JSON.parse(fs.readFileSync(path.join(root, 'art/01-comfy/api.json'), 'utf8'));
+import { parseArgs } from 'node:util';
+const {values:{scene,run}}=parseArgs({options:{scene:{type:'string',default:'04'},run:{type:'boolean'}}});
+assert(/^(0[1-9]|10)$/.test(scene), 'Use --scene 01 through --scene 10');
+const file=scene==='04'?'art/01-comfy/api.json':'art/studies/scenes/'+scene+'/api.json';
+const graph=JSON.parse(fs.readFileSync(path.join(root,file),'utf8'));
 const { seed, steps, cfg, sampler_name, scheduler } = graph[3].inputs;
 const { width, height } = graph[5].inputs;
-console.log({ model:graph[4].inputs.ckpt_name, seed, steps, cfg, sampler_name, scheduler, width, height });
-if (!process.argv.includes('--run')) {
+console.log({ scene, model:graph[4].inputs.ckpt_name, seed, steps, cfg, sampler_name, scheduler, width, height });
+if (!run) {
   console.log('Plan only. Pass --run to queue one sketch in the local ComfyUI.');
   process.exit(0);
 }
@@ -22,7 +26,7 @@ async function get(route, options={}) {
   if (!res.ok) throw Error(route+' '+res.status+' '+(await res.text()).slice(0,500));
   return res;
 }
-const out = path.join(root, 'out','sketch-'+Date.now());
+const out = path.join(root, 'out','sketch-'+scene+'-'+Date.now());
 fs.mkdirSync(out,{recursive:true});
 const job = await (await get('prompt',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt:graph})})).json();
 assert(job.prompt_id, 'No task ID');
