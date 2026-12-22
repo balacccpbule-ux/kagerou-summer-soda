@@ -1,0 +1,230 @@
+{
+  "title": "【东方Project】汽水放晴 · 今泉影狼 | Summer Soda · Kagerou Imaizumi [4K]",
+  "description": "檐下的风铃响了。影狼侧了侧耳朵，低头喝了一口蜜瓜汽水，再抬眼时，嘴角还带着一点笑意。\n\n今泉影狼｜东方辉针城\n角色原作　ZUN / 上海爱丽丝幻乐团\n非官方东方同人作品。插画使用 AI 辅助绘制，经过手工修图，以 WebGL 分层制作动态效果。\n\n3840 × 2160 · 16∶9 · 无声\n默认 20 秒循环，最高 60 FPS，实际帧率随设备和 Wallpaper Engine 设置而定。\n可调节眨眼、耳朵、头发、呼吸、喝汽水、披肩、风铃与溪水等细节。想让镜头静止，把「镜头微移」调到 0 即可。\n\nSummer Soda · Kagerou Imaizumi\nA quiet summer afternoon from Touhou Project. The wind chime rings, Kagerou flicks an ear and looks up from her melon soda.\nUnofficial fan work. Original character by ZUN / Team Shanghai Alice. AI-assisted artwork, manually retouched and animated in WebGL.\n4K · Silent · 20-second loop at default speed · Up to 60 FPS. Set the camera motion slider to 0 for a fixed view.",
+  "type": "web",
+  "file": "index.html",
+  "preview": "preview.gif",
+  "general": {
+    "properties": {
+      "screenmode": {
+        "order": 1,
+        "text": "屏幕适配",
+        "type": "combo",
+        "value": "auto",
+        "options": [
+          {
+            "value": "auto",
+            "label": "自动取景"
+          },
+          {
+            "value": "cover",
+            "label": "铺满屏幕"
+          },
+          {
+            "value": "contain",
+            "label": "完整构图"
+          }
+        ]
+      },
+      "camera": {
+        "order": 2,
+        "text": "镜头微移 · 0 为固定机位",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "precision": 0
+      },
+      "speed": {
+        "order": 3,
+        "text": "播放速度 ％",
+        "type": "slider",
+        "value": 100,
+        "min": 50,
+        "max": 135,
+        "step": 1,
+        "precision": 0
+      },
+      "hair": {
+        "order": 4,
+        "text": "长发与碎发",
+        "type": "slider",
+        "value": 112,
+        "min": 0,
+        "max": 130,
+        "step": 1,
+        "precision": 0
+      },
+      "ears": {
+        "order": 5,
+        "text": "耳朵动作",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 120,
+        "step": 1,
+        "precision": 0
+      },
+      "blink": {
+        "order": 6,
+        "text": "自然眨眼",
+        "type": "bool",
+        "value": true
+      },
+      "gaze": {
+        "order": 7,
+        "text": "目光与侧头",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 125,
+        "step": 1,
+        "precision": 0
+      },
+      "expression": {
+        "order": 8,
+        "text": "浅笑与托腮",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 125,
+        "step": 1,
+        "precision": 0
+      },
+      "breath": {
+        "order": 9,
+        "text": "呼吸起伏",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 120,
+        "step": 1,
+        "precision": 0
+      },
+      "sip": {
+        "order": 10,
+        "text": "喝汽水",
+        "type": "bool",
+        "value": true
+      },
+      "grip": {
+        "order": 11,
+        "text": "指尖握杯",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 135,
+        "step": 1,
+        "precision": 0
+      },
+      "cloth": {
+        "order": 12,
+        "text": "披肩与缎带",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 135,
+        "step": 1,
+        "precision": 0
+      },
+      "details": {
+        "order": 13,
+        "text": "发丝、睫毛与反光",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 135,
+        "step": 1,
+        "precision": 0
+      },
+      "garden": {
+        "order": 14,
+        "text": "庭院风力",
+        "type": "slider",
+        "value": 114,
+        "min": 0,
+        "max": 145,
+        "step": 1,
+        "precision": 0
+      },
+      "leaves": {
+        "order": 15,
+        "text": "飘落的青枫叶",
+        "type": "bool",
+        "value": true
+      },
+      "wind": {
+        "order": 16,
+        "text": "风铃与纸签",
+        "type": "slider",
+        "value": 103,
+        "min": 0,
+        "max": 140,
+        "step": 1,
+        "precision": 0
+      },
+      "sun": {
+        "order": 17,
+        "text": "日光与桌面反射",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 130,
+        "step": 1,
+        "precision": 0
+      },
+      "shaft": {
+        "order": 18,
+        "text": "林间光束",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 140,
+        "step": 1,
+        "precision": 0
+      },
+      "water": {
+        "order": 19,
+        "text": "溪水波光",
+        "type": "slider",
+        "value": 112,
+        "min": 0,
+        "max": 135,
+        "step": 1,
+        "precision": 0
+      },
+      "pollen": {
+        "order": 20,
+        "text": "空气微尘",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 130,
+        "step": 1,
+        "precision": 0
+      },
+      "bubbles": {
+        "order": 21,
+        "text": "汽水气泡",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 140,
+        "step": 1,
+        "precision": 0
+      },
+      "schemecolor": {
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.1843137255 0.3411764706 0.2941176471"
+      }
+    }
+  },
+  "version": 0,
+  "tags": [
+    "Anime"
+  ],
+  "visibility": "public",
+  "contentrating": "Everyone"
+}

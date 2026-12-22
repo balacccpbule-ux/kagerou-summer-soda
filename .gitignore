@@ -1,0 +1,18 @@
+node_modules/
+.env
+.env.*
+*.local
+*.log
+.DS_Store
+Thumbs.db
+/Web/v2.js
+/Web/garden.js
+/制作记录/检查/
+/Kagerou_Summer_Soda_4K/
+/汽水放晴 4K-单文件壁纸.html
+/试映与调节.html
+/*.mp4
+/*.zip
+/out/
+/art/references/*
+!/art/references/inputs.json

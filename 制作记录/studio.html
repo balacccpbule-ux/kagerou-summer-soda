@@ -1,0 +1,105 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>汽水放晴 4K ・ 今泉影狼</title><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;--leaf:#d4efac;--soft:#b2cbbd;--line:#345245;color:#f5f1dc;background:#0f1d19;font-family:'Microsoft YaHei UI','Microsoft YaHei',sans-serif}
+body{margin:0;padding:clamp(18px,2.8vh,42px) 3.8vw 20px;max-width:2140px;margin-inline:auto}
+header,.actions,footer,.between,nav,.row,.timeline,.marks,.title{display:flex;align-items:center;gap:12px}
+header,.between,.row,footer{justify-content:space-between}
+header{margin-bottom:2.2vh;flex-wrap:wrap}.title{gap:18px}
+h1{font:normal clamp(32px,3vw,53px) 'SimSun',serif;letter-spacing:.14em;margin:0;white-space:nowrap}
+.title span{letter-spacing:.16em;font-size:13px;color:#c9daac;padding-left:19px;border-left:1px solid #537263}
+button{font:inherit;font-size:14px;border:1px solid #476451;background:#1a332a;color:#ecf1dc;cursor:pointer;padding:9px 14px;border-radius:6px;white-space:nowrap}
+button:hover{background:#315b45}button:focus-visible,a:focus-visible{outline:2px solid #ffdb8e}
+button[aria-pressed=true],#save{background:var(--leaf);color:#1b2a15;border-color:transparent}
+nav{padding:4px;background:#182e26;gap:5px;border:1px solid #3c5a49;border-radius:9px}nav button{border:none;background:transparent;min-width:110px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(256px,21vw,336px);gap:clamp(18px,2vw,42px);align-items:start}section{min-width:0}
+#stage{position:relative;overflow:hidden;border-radius:6px;aspect-ratio:16/9;background:#172c26}
+#stage.close canvas,#stage.close #still{transform-origin:center;transform:scale(1.85) translate(-21.3%,14.85%)}
+#stage:fullscreen{width:100vw;height:100vh;border-radius:0;background:#000}
+canvas,#still{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.actions,.marks,footer{flex-wrap:wrap}.actions{gap:8px}.timeline{gap:15px;margin:15px 0}
+input{accent-color:#d2e8a3;cursor:pointer}input[type=range]{width:100%;margin:0;display:block;min-width:0}
+output{font-variant-numeric:tabular-nums;color:var(--leaf)}#clock{font:16px Georgia;white-space:nowrap}
+.actions small{margin-left:auto}.marks{border-top:1px solid var(--line);padding-top:15px;margin-top:17px;gap:9px}
+.marks button{font-size:13px;background:transparent;padding:7px 11px}i{color:#dcebb3;margin-right:7px;font:italic 15px Georgia}
+aside{border-left:1px solid var(--line);padding-left:clamp(15px,1.6vw,32px)}
+small,p,footer,summary{font-size:13px;color:var(--soft);line-height:1.75}
+p{margin:8px 0}h2{font-weight:500;font-size:20px;margin:0;letter-spacing:.13em}
+#reset{color:var(--leaf);border:none;padding:4px 0;background:none;font-size:13px}
+label{display:block;margin:15px 0;font-size:14px}.row{margin:0 0 8px;line-height:20px}.check{display:flex;align-items:center;gap:10px;cursor:pointer}
+.check input{width:16px;height:16px;margin:0}.check + .check{margin-top:0}
+details{border-block:1px solid var(--line);margin:13px 0}
+summary{cursor:pointer;padding:9px 0;color:#dce8bd}
+#save{width:100%;font-weight:600;letter-spacing:.06em}a{color:var(--leaf);text-underline-offset:5px}
+#alert{display:none;color:#fde09a}body[data-gpu] #alert,body[data-fault] #alert{display:block}
+footer{border-top:1px solid var(--line);margin-top:2.5vh;padding-top:13px}
+@media(max-width:980px){main{grid-template-columns:1fr}aside{padding:17px 0 0;border:0;border-top:1px solid var(--line)}#sliders,#extra{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}label{margin:10px 0}.title span{letter-spacing:.04em;padding-left:14px;font-size:12px}.actions small{margin-left:0}}
+@media(max-width:540px){nav{width:100%}nav button{flex:1}.actions button{padding:7px 11px}.marks{gap:6px}.marks button{font-size:12px}.title{gap:8px}.actions small{display:none}label{font-size:13px}}
+</style></head>
+<body>
+<header><div class="title"><h1>汽水放晴 4K</h1><span>今泉影狼　/　夏日微风</span></div><nav><button id="drift" aria-pressed="true">平面微移</button><button id="fixed" aria-pressed="false">固定机位</button></nav></header>
+<main><section><div id="stage"><canvas id="summer" width="3840" height="2160" aria-label="影狼在树影下喝蜜瓜汽水"></canvas><img id="still" alt="静态原画" hidden></div>
+<div class="timeline"><input type="range" min="0" max="19.99" step=".01" id="seek" value="0" aria-label="时间"><output id="clock">0.00 / 20 s</output></div>
+<div class="actions"><button id="play">暂停</button><button id="compare">看原画</button><button id="closeup" aria-pressed="false">人物近景</button><button id="full">全屏</button><small id="motion">正对画面，缓慢平移</small></div>
+<div class="marks"></div><p id="alert">当前浏览器无法运行完整效果。可以直接看下方视频。</p>
+</section><aside>
+<div class="between"><h2>画面调节</h2><button id="reset">恢复默认</button></div>
+<div id="sliders"></div>
+<details><summary>眨眼、呼吸与庭院细节</summary><div id="extra"></div></details>
+<button id="save">保存单文件壁纸</button>
+<p id="hint">保存当前设置，双击下载的 HTML 即可离线播放。</p></aside></main>
+<footer><span>3840 × 2160　·　20 秒循环　·　空格暂停　·　M 切换机位</span>
+<div><a href="汽水放晴 4K-平面微移.mp4">微移视频</a>　　 <a href="汽水放晴 4K-固定机位.mp4">固定视频</a></div></footer>
+<!--ENGINE-->
+<script>
+const $=s=>document.querySelector(s);
+const modes=[['camera','镜头位移',100],['gaze','视线和侧耳',125],['expression','笑意与托腮',125],['grip','握杯指尖',135],['details','睫毛、发丝与反光',135],['cloth','披肩和缎带',140],['hair','发束摆幅',130],['blink','自然眨眼'],['sip','喝汽水'],['ears','耳朵动作',120],['breath','呼吸起伏',120],['shaft','林间光束',140],['sun','阳光与折射',130],['garden','庭院风力',145],['leaves','飘落的枫叶'],['wind','风铃纸签',140],['water','水面折光',135],['pollen','浮尘',130],['bubbles','汽水气泡',140]];
+const template=PLACEHOLDER;
+function init(){
+ if(!window.summer?.render){if(!document.body.dataset.fault)requestAnimationFrame(init);return}
+ const {canvas,settings,originalSettings,render}=summer,stop=wallpaperPropertyListener;
+ $('#still').src=window.summerImage;
+ let saved=1;
+ function paint(){
+  for(const [key,name,high] of modes){
+    if(high){$('#'+key).value=Math.round(settings[key]*100);$('#o'+key).value=$('#'+key).value+'%'}
+    else $('#'+key).checked=!!settings[key];
+  }
+  $('#drift').setAttribute('aria-pressed',settings.camera>0);$('#fixed').setAttribute('aria-pressed',settings.camera===0);
+  $('#motion').textContent=settings.camera?'正对画面　·　水平 ±'+(5.28*settings.camera).toFixed(2)+' px　垂直 ±'+(2.65*settings.camera).toFixed(2)+' px':'固定机位　·　仅画内元素运动';
+  render(summer.status.elapsed);
+ }
+ for(const [j,[key,name,high]] of modes.entries()){
+  const tag=document.createElement('label');
+  tag.innerHTML=high?'<div class="row"><span>'+name+'</span><output id="o'+key+'"></output></div><input id="'+key+'" type="range" min="0" max="'+high+'" step="1">':'<input id="'+key+'" type="checkbox">'+name;
+  if(!high)tag.className='check';$(j<7?'#sliders':'#extra').append(tag);
+  $('#'+key).oninput=e=>{settings[key]=high?+e.target.value/100:+e.target.checked;if(key==='camera'&&settings.camera>0)saved=settings.camera;paint()}
+ }
+ $('#fixed').onclick=()=>{settings.camera=0;paint()};
+ $('#drift').onclick=()=>{settings.camera=saved;paint()};
+ $('#reset').onclick=()=>{Object.assign(settings,originalSettings);saved=1;paint()};
+ function pause(v){stop.setPaused(v);$('#play').textContent=v?'播放':'暂停'}
+ $('#play').onclick=()=>pause(!summer.status.frozen);
+ $('#compare').onclick=()=>{let image=$('#still');image.hidden=!image.hidden;$('#compare').textContent=image.hidden?'看原画':'看动画'};
+ $('#seek').oninput=e=>{pause(true);summer.seek(+e.target.value)};
+ $('#closeup').onclick=()=>{const on=$('#stage').classList.toggle('close');$('#closeup').setAttribute('aria-pressed',on);$('#closeup').textContent=on?'回到全景':'人物近景'};
+ $('#full').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('#stage').requestFullscreen();
+ $('#stage').ondblclick=$('#full').onclick;
+ for(const [t,n] of [[1.27,'侧耳听风'],[3.24,'垂眸啜饮'],[5.13,'抬眼浅笑'],[9.01,'轻轻眨眼'],[12.46,'指尖收紧'],[14.32,'闭眼回味']]){
+  const b=document.createElement('button');b.innerHTML='<i>'+t.toFixed(2)+'</i>'+n;
+  b.onclick=()=>{if(!$('#still').hidden)$('#compare').click();summer.seek(t);pause(false)};$('.marks').append(b)
+ }
+ $('#save').onclick=()=>{
+  let code='<script>window.summerConfig='+JSON.stringify(settings)+';<\/script>\n';
+  for(const id of ['artset','gardenURI','engine'])code+='<script>'+$('#'+id).textContent+'<\/script>\n';
+  const html=template.replace('<!--DATA-->',()=>code);
+  const link=document.createElement('a');link.download='汽水放晴 4K-自定版.html';link.href=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}));
+  link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000);$('#hint').textContent='已生成独立壁纸，M 切换镜头，双击画面全屏。';
+ };
+ addEventListener('keydown',e=>{if(e.repeat)return;if(e.code==='Space'){e.preventDefault();$('#play').click()}if(e.code==='KeyM')$(settings.camera?'#fixed':'#drift').click()});
+ function tick(){const u=summer.status.elapsed;$('#seek').value=u;$('#clock').textContent=u.toFixed(2)+' / 20 s';requestAnimationFrame(tick)}
+ paint();tick()
+}init();
+</script></body></html>
+
+

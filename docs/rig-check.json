@@ -1,0 +1,677 @@
+[
+  {
+    "strength": 0,
+    "seam": 0,
+    "maxError": 3.552713678800501e-15,
+    "maxArc": 0,
+    "maxSegment": 0,
+    "traces": [
+      {
+        "label": "west flyaway",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "west temple",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "ear to loop",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "upper ring",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "ribbon",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "long outer bow",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "thin outer bow",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "middle filament",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "west trailing edge",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "outer silk",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "rear curl",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "inner gold",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "low curl",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "heavy mane",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "edge of sleeve",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "copper fold",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "side curl",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "top tip",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "below tip",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "east light",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "over screen",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "east fringe",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "outer east",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "inner east",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "east back",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "east ends",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      },
+      {
+        "label": "east outside",
+        "dArc": 0,
+        "segment": 0,
+        "peak": 0,
+        "spanX": 0,
+        "spanY": 0
+      }
+    ]
+  },
+  {
+    "strength": 1.12,
+    "seam": 0,
+    "maxError": 1.2789769243681803e-13,
+    "maxArc": 0.007310298623964373,
+    "maxSegment": 0.0361008905884358,
+    "traces": [
+      {
+        "label": "west flyaway",
+        "dArc": 0.001095445475490564,
+        "segment": 0.006232443245402175,
+        "peak": 33,
+        "spanX": 5.317118571704441,
+        "spanY": 21.7782865837587
+      },
+      {
+        "label": "west temple",
+        "dArc": 0.004261355351761864,
+        "segment": 0.024975959221873678,
+        "peak": 42,
+        "spanX": 6.128254858317632,
+        "spanY": 2.6426748875077237
+      },
+      {
+        "label": "ear to loop",
+        "dArc": 0.006145976567050626,
+        "segment": 0.025116553375491346,
+        "peak": 962,
+        "spanX": 12.96070641912388,
+        "spanY": 24.044472139177742
+      },
+      {
+        "label": "upper ring",
+        "dArc": 0.007310298623964373,
+        "segment": 0.018189968058474726,
+        "peak": 73,
+        "spanX": 11.26500873959526,
+        "spanY": 28.751881080902876
+      },
+      {
+        "label": "ribbon",
+        "dArc": 0.002560009812189401,
+        "segment": 0.010026886163174709,
+        "peak": 781,
+        "spanX": 25.76104358065868,
+        "spanY": 36.05992494352722
+      },
+      {
+        "label": "long outer bow",
+        "dArc": 0.002577461447379026,
+        "segment": 0.016370723146469368,
+        "peak": 42,
+        "spanX": 34.72864298252557,
+        "spanY": 54.29668448624966
+      },
+      {
+        "label": "thin outer bow",
+        "dArc": 0.0012384623579104748,
+        "segment": 0.00512704198275582,
+        "peak": 1168,
+        "spanX": 35.814867541026956,
+        "spanY": 54.87818345066762
+      },
+      {
+        "label": "middle filament",
+        "dArc": 0.0006085206484908179,
+        "segment": 0.007481167635277064,
+        "peak": 440,
+        "spanX": 35.70682312085523,
+        "spanY": 51.23047163360707
+      },
+      {
+        "label": "west trailing edge",
+        "dArc": 0.0004834855139694838,
+        "segment": 0.007393332638728323,
+        "peak": 279,
+        "spanX": 63.11021020462556,
+        "spanY": 89.45774074814426
+      },
+      {
+        "label": "outer silk",
+        "dArc": 0.0013700735351001025,
+        "segment": 0.00844531836997131,
+        "peak": 450,
+        "spanX": 56.16696478214351,
+        "spanY": 61.55220467322488
+      },
+      {
+        "label": "rear curl",
+        "dArc": 0.00037777216525025636,
+        "segment": 0.003981936667529551,
+        "peak": 319,
+        "spanX": 39.07923533903863,
+        "spanY": 51.9211414751951
+      },
+      {
+        "label": "inner gold",
+        "dArc": 0.00199904973234033,
+        "segment": 0.016321907953505077,
+        "peak": 794,
+        "spanX": 48.375172496915866,
+        "spanY": 40.00168611913068
+      },
+      {
+        "label": "low curl",
+        "dArc": 0.0011207625031985913,
+        "segment": 0.0075297804625884535,
+        "peak": 8,
+        "spanX": 53.36477537134101,
+        "spanY": 62.6424519877753
+      },
+      {
+        "label": "heavy mane",
+        "dArc": 0.0018130567456970947,
+        "segment": 0.012733596041299866,
+        "peak": 482,
+        "spanX": 46.28336530621823,
+        "spanY": 39.16091884256775
+      },
+      {
+        "label": "edge of sleeve",
+        "dArc": 0.000771198691421171,
+        "segment": 0.005271176412057654,
+        "peak": 329,
+        "spanX": 46.331193572996426,
+        "spanY": 29.164295475451354
+      },
+      {
+        "label": "copper fold",
+        "dArc": 0.0005479844416254043,
+        "segment": 0.0031091660994906345,
+        "peak": 230,
+        "spanX": 37.37969786020312,
+        "spanY": 25.119616147674833
+      },
+      {
+        "label": "side curl",
+        "dArc": 0.0037275809767423063,
+        "segment": 0.0361008905884358,
+        "peak": 503,
+        "spanX": 11.644499986952724,
+        "spanY": 8.462504434560287
+      },
+      {
+        "label": "top tip",
+        "dArc": 0.003580599574912302,
+        "segment": 0.01739804965128411,
+        "peak": 782,
+        "spanX": 9.092991664331748,
+        "spanY": 22.870301150201044
+      },
+      {
+        "label": "below tip",
+        "dArc": 0.0038788047134574732,
+        "segment": 0.02743993485616958,
+        "peak": 479,
+        "spanX": 14.867543586447027,
+        "spanY": 18.882642193217976
+      },
+      {
+        "label": "east light",
+        "dArc": 0.0017281096627306258,
+        "segment": 0.016209996253532255,
+        "peak": 375,
+        "spanX": 30.386637743417396,
+        "spanY": 18.200627423079823
+      },
+      {
+        "label": "over screen",
+        "dArc": 0.0014395238108899644,
+        "segment": 0.012321006172562265,
+        "peak": 801,
+        "spanX": 40.12432758864861,
+        "spanY": 31.095682904289333
+      },
+      {
+        "label": "east fringe",
+        "dArc": 0.0026292458981401756,
+        "segment": 0.013032675371270286,
+        "peak": 805,
+        "spanX": 57.87631855362588,
+        "spanY": 37.67183998503788
+      },
+      {
+        "label": "outer east",
+        "dArc": 0.001245914550539573,
+        "segment": 0.006520440506542657,
+        "peak": 84,
+        "spanX": 61.2996318185501,
+        "spanY": 42.45490910024796
+      },
+      {
+        "label": "inner east",
+        "dArc": 0.0006478864462358125,
+        "segment": 0.0031163772213688157,
+        "peak": 40,
+        "spanX": 47.94307713917078,
+        "spanY": 27.967873620219734
+      },
+      {
+        "label": "east back",
+        "dArc": 0.0001552555965520508,
+        "segment": 0.0024911137466081534,
+        "peak": 144,
+        "spanX": 59.023131247653964,
+        "spanY": 23.146159807987715
+      },
+      {
+        "label": "east ends",
+        "dArc": 0.0016377970835523836,
+        "segment": 0.010724909854249232,
+        "peak": 400,
+        "spanX": 75.97780379695041,
+        "spanY": 38.655281170929584
+      },
+      {
+        "label": "east outside",
+        "dArc": 0.000549600637825387,
+        "segment": 0.004690491582557854,
+        "peak": 949,
+        "spanX": 71.77725706644287,
+        "spanY": 42.27458198400063
+      }
+    ]
+  },
+  {
+    "strength": 1.3,
+    "seam": 0,
+    "maxError": 1.2434497875801753e-13,
+    "maxArc": 0.008499379105931348,
+    "maxSegment": 0.042206998738495205,
+    "traces": [
+      {
+        "label": "west flyaway",
+        "dArc": 0.0012940821456293161,
+        "segment": 0.007469075567281491,
+        "peak": 33,
+        "spanX": 6.157833072018093,
+        "spanY": 25.278958131486092
+      },
+      {
+        "label": "west temple",
+        "dArc": 0.00497164321064969,
+        "segment": 0.029227851287342066,
+        "peak": 42,
+        "spanX": 7.11777537696571,
+        "spanY": 3.075365163080164
+      },
+      {
+        "label": "ear to loop",
+        "dArc": 0.007104454536489335,
+        "segment": 0.029077432888580113,
+        "peak": 962,
+        "spanX": 15.04957124062912,
+        "spanY": 27.91704609170938
+      },
+      {
+        "label": "upper ring",
+        "dArc": 0.008499379105931348,
+        "segment": 0.02131306367501873,
+        "peak": 73,
+        "spanX": 13.065542398887601,
+        "spanY": 33.37855311406179
+      },
+      {
+        "label": "ribbon",
+        "dArc": 0.0029756487866323678,
+        "segment": 0.011657013649072567,
+        "peak": 781,
+        "spanX": 29.901705554963655,
+        "spanY": 41.84558137434942
+      },
+      {
+        "label": "long outer bow",
+        "dArc": 0.0030029656918759695,
+        "segment": 0.019103089958657282,
+        "peak": 42,
+        "spanX": 40.30456461215249,
+        "spanY": 63.041537229973756
+      },
+      {
+        "label": "thin outer bow",
+        "dArc": 0.0014404208175513578,
+        "segment": 0.00594555851471501,
+        "peak": 1168,
+        "spanX": 41.564254932258336,
+        "spanY": 63.715924489867575
+      },
+      {
+        "label": "middle filament",
+        "dArc": 0.0007062226106261393,
+        "segment": 0.008653197540147595,
+        "peak": 440,
+        "spanX": 41.44391515136908,
+        "spanY": 59.47907092539572
+      },
+      {
+        "label": "west trailing edge",
+        "dArc": 0.0005719892871003385,
+        "segment": 0.008542569900638286,
+        "peak": 279,
+        "spanX": 73.27635889973999,
+        "spanY": 103.82459773661094
+      },
+      {
+        "label": "outer silk",
+        "dArc": 0.0015702458873532166,
+        "segment": 0.009783887074255926,
+        "peak": 450,
+        "spanX": 65.18574653453118,
+        "spanY": 71.43107598441156
+      },
+      {
+        "label": "rear curl",
+        "dArc": 0.0004430954077698779,
+        "segment": 0.0046301097254564105,
+        "peak": 319,
+        "spanX": 45.37193995062273,
+        "spanY": 60.27589207446408
+      },
+      {
+        "label": "inner gold",
+        "dArc": 0.002348799116873801,
+        "segment": 0.018984741571398178,
+        "peak": 794,
+        "spanX": 56.12793117314823,
+        "spanY": 46.42506340713771
+      },
+      {
+        "label": "low curl",
+        "dArc": 0.0013076271867789035,
+        "segment": 0.008589824874246865,
+        "peak": 8,
+        "spanX": 61.94160020072786,
+        "spanY": 72.70032209405349
+      },
+      {
+        "label": "heavy mane",
+        "dArc": 0.002086618009077501,
+        "segment": 0.014824860756718516,
+        "peak": 482,
+        "spanX": 53.70118161931782,
+        "spanY": 45.470003670491224
+      },
+      {
+        "label": "edge of sleeve",
+        "dArc": 0.0009040910814557268,
+        "segment": 0.006188277584008084,
+        "peak": 329,
+        "spanX": 53.76196649212352,
+        "spanY": 33.87728666917769
+      },
+      {
+        "label": "copper fold",
+        "dArc": 0.0006360023838851703,
+        "segment": 0.0036447901442104857,
+        "peak": 230,
+        "spanX": 43.38230613178439,
+        "spanY": 29.16200457570085
+      },
+      {
+        "label": "side curl",
+        "dArc": 0.004328638969979259,
+        "segment": 0.042206998738495205,
+        "peak": 503,
+        "spanX": 13.499526482002238,
+        "spanY": 9.779239081662922
+      },
+      {
+        "label": "top tip",
+        "dArc": 0.00411722541390902,
+        "segment": 0.020250027420130712,
+        "peak": 782,
+        "spanX": 10.575781188656492,
+        "spanY": 26.537704380876562
+      },
+      {
+        "label": "below tip",
+        "dArc": 0.004559988979218277,
+        "segment": 0.03177177348079541,
+        "peak": 479,
+        "spanX": 17.285567470567912,
+        "spanY": 21.903524954471436
+      },
+      {
+        "label": "east light",
+        "dArc": 0.0020601266734401324,
+        "segment": 0.019606563057131154,
+        "peak": 375,
+        "spanX": 35.28010431889197,
+        "spanY": 21.112852363366528
+      },
+      {
+        "label": "over screen",
+        "dArc": 0.0016793888024870807,
+        "segment": 0.014302732601026547,
+        "peak": 801,
+        "spanX": 46.56537886752358,
+        "spanY": 36.08018971201864
+      },
+      {
+        "label": "east fringe",
+        "dArc": 0.0030712546677862385,
+        "segment": 0.015494533285112522,
+        "peak": 805,
+        "spanX": 67.16779133867112,
+        "spanY": 43.71614448915625
+      },
+      {
+        "label": "outer east",
+        "dArc": 0.0014640270121418775,
+        "segment": 0.007661007406290832,
+        "peak": 84,
+        "spanX": 71.14199579518618,
+        "spanY": 49.24513543361104
+      },
+      {
+        "label": "inner east",
+        "dArc": 0.0007514730027824434,
+        "segment": 0.0035983619198652894,
+        "peak": 41,
+        "spanX": 55.68349576655737,
+        "spanY": 32.4387819728463
+      },
+      {
+        "label": "east back",
+        "dArc": 0.00018499662476911816,
+        "segment": 0.0028956499962560223,
+        "peak": 145,
+        "spanX": 68.51830574966107,
+        "spanY": 26.83102552286732
+      },
+      {
+        "label": "east ends",
+        "dArc": 0.001889242495220822,
+        "segment": 0.012158828618293649,
+        "peak": 496,
+        "spanX": 88.18206075123226,
+        "spanY": 44.870801299533696
+      },
+      {
+        "label": "east outside",
+        "dArc": 0.0006417172911807878,
+        "segment": 0.00548069511710203,
+        "peak": 949,
+        "spanX": 83.31989569726238,
+        "spanY": 49.04613718669566
+      }
+    ]
+  }
+]

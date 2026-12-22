@@ -1,0 +1,98 @@
+{
+  "host": "Edge / offline, simulated WE property callbacks",
+  "source": "69bcf5d8090b050bf3265eb7647f709989bbffe6e0cd33c47b10e00268966d51",
+  "files": [
+    "index.html",
+    "preview.gif",
+    "project.json"
+  ],
+  "gifBytes": 442268,
+  "callbackTests": {
+    "native": [
+      [
+        3840,
+        2160
+      ],
+      [
+        3840,
+        2160,
+        3840,
+        2160
+      ]
+    ],
+    "changed": [
+      "screenmode",
+      "camera",
+      "speed",
+      "hair",
+      "ears",
+      "blink",
+      "gaze",
+      "expression",
+      "breath",
+      "sip",
+      "grip",
+      "cloth",
+      "details",
+      "garden",
+      "leaves",
+      "wind",
+      "sun",
+      "shaft",
+      "water",
+      "pollen",
+      "bubbles"
+    ],
+    "bad": [],
+    "mismatch": [],
+    "paused": {
+      "fps": 30,
+      "frozen": true,
+      "elapsed": 2.4
+    }
+  },
+  "layouts": [
+    [
+      1280,
+      720,
+      "cover",
+      "none",
+      3840,
+      1280
+    ],
+    [
+      1680,
+      720,
+      "contain",
+      "block",
+      3840,
+      1680
+    ],
+    [
+      500,
+      840,
+      "cover",
+      "none",
+      3840,
+      500
+    ],
+    [
+      1024,
+      768,
+      "cover",
+      "none",
+      3840,
+      1024
+    ]
+  ],
+  "resumed": true,
+  "metrics": {
+    "30": 29.4,
+    "60": 56.5
+  },
+  "noGPU": {
+    "flag": "unavailable",
+    "lit": true
+  },
+  "errors": []
+}
